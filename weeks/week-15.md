@@ -7,7 +7,7 @@ your presentation ready, Friday is the presentations, and the report follows on 
 
 | | |
 |---|---|
-| **Tue 12/8** | **Project work day.** No lecture. Sit with your team, get the deploy green, fix what is broken, and rehearse. **Homework 10 due, 11:59 PM.** |
+| **Tue 12/8** | **Project work day.** No lecture. Sit with your team, get the deploy green, fix what is broken, and rehearse. **Homework 10 due, 11:59 PM.** [Slides: one project goes live on the showcase](../slides/26_live_showcase_deploy.pdf) |
 | **Fri 12/11** | **Final presentations.** Ten minutes per team: eight to present, two for questions. |
 | **Wed 12/16, 9:00 AM** | **Final report due**, in your team repo and on the LMS. |
 
